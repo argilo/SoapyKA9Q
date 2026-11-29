@@ -43,3 +43,7 @@ SOAPY_SDR_MODULE_UTIL(
 )
 
 target_link_libraries(KA9Q PRIVATE bsd)
+
+set(CMAKE_CXX_STANDARD 20)
+add_executable(test_proto test_proto.cpp)
+add_test(NAME test_proto COMMAND test_proto)
